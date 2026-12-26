@@ -1,0 +1,14 @@
+{
+  "matter": "DEMO-17",
+  "goal": "Respond to the late charge while preserving the supplier relationship.",
+  "strategy": "Negotiate using a documented comparison of receipt and deadline.",
+  "order": "PO-17",
+  "team": "Supplier team",
+  "record": [
+    {"id":"A","kind":"agreement","order":"PO-17","date":"2026-05-10","source":"Agreement §4","text":"The original deadline is 10 May."},
+    {"id":"B","kind":"receipt","order":"PO-17","date":"2026-05-12","source":"Signed receipt p.1","text":"Received on 12 May."},
+    {"id":"C","kind":"lead","order":"PO-17","source":"Buyer email ¶2","text":"A later amendment may apply."}
+  ],
+  "update":{"id":"D","kind":"amendment","order":"PO-17","date":"2026-05-15","signed":true,"source":"Amendment §1","text":"Delivery deadline revised to 15 May."},
+  "review":{"reviewer":"Simulated counsel","scope_confirmed":true,"receipt_controls":true,"approve":true}
+}
